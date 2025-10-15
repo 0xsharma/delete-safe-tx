@@ -1,0 +1,23 @@
+{
+    "name": "delete-safe-tx",
+    "version": "1.1.0",
+    "description": "Script to delete transactions from Gnosis Safe backend",
+    "main": "dist/delete-tx.js",
+    "scripts": {
+        "build": "tsc",
+        "start": "node dist/delete-tx.js",
+        "dev": "ts-node src/delete-tx.ts"
+    },
+    "dependencies": {
+        "@ledgerhq/hw-app-eth": "^6.46.0",
+        "@ledgerhq/hw-transport-node-hid": "^6.29.13",
+        "axios": "^1.6.0",
+        "dotenv": "^16.3.1",
+        "ethers": "^6.8.0"
+    },
+    "devDependencies": {
+        "@types/node": "^20.0.0",
+        "ts-node": "^10.9.0",
+        "typescript": "^5.0.0"
+    }
+}
